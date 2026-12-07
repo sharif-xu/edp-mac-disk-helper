@@ -1,0 +1,80 @@
+{
+  "iterations": 5,
+  "v0.6.2": {
+    "loaded_modules": {
+      "writer": {
+        "path": "work/benchmarks/v062/writer.py",
+        "sha256": "aba67330156d9c9059ca35f5d194f94d55abb0a530ccd4be3ad1dd2a45189e55"
+      },
+      "transactions": {
+        "path": "work/benchmarks/v062/transactions.py",
+        "sha256": "b735ad56c66b21d9a7b72da0ab7410c5fdffd07a33214fd9dbb970e1552786a2"
+      },
+      "service": {
+        "path": "work/benchmarks/v062/service.py",
+        "sha256": "6f970f93a2d8a75a30802748a790e464904abff1ecc5649fefca15fb92406a80"
+      },
+      "libedp_ntfs_writer": {
+        "path": "work/benchmarks/v062/libedp_ntfs_writer.dylib",
+        "sha256": "d1632215fbf428a16087022c8c08f47d869e4637be90603565924af619ebde63"
+      }
+    },
+    "small_files_write_sec": 0.1571,
+    "small_files_write_kb_s": 3062.566,
+    "small_files_read_sec": 0.0321,
+    "small_files_read_kb_s": 14977.272,
+    "large_file_write_sec": 0.072,
+    "large_file_write_mb_s": 55.616,
+    "large_file_read_sec": 0.0017,
+    "large_file_read_mb_s": 2447.276,
+    "service_readonly_checks_sec": 0.1223,
+    "integrity_verified": true
+  },
+  "v1.0.0": {
+    "loaded_modules": {
+      "writer": {
+        "path": "work/benchmarks/v100/writer.py",
+        "sha256": "5c79399e95b7577d08fdb98a15460f07c7b555769bfad95c402922e1834a99c3"
+      },
+      "transactions": {
+        "path": "work/benchmarks/v100/transactions.py",
+        "sha256": "a924a40da54bbf4f8572d935c398dae4525aa5a62ec2825190a95ca42df1e31b"
+      },
+      "service": {
+        "path": "work/benchmarks/v100/service.py",
+        "sha256": "a5f75393b7e9c0e70096249937d40dc5866bd01d72dd7ff96270f4661cc88dfd"
+      },
+      "libedp_ntfs_writer": {
+        "path": "work/benchmarks/v100/libedp_ntfs_writer.dylib",
+        "sha256": "2d6f4e16854ec3bb80eb5c2e90c2a741830b67ea984e96ab83898d165989f337"
+      }
+    },
+    "small_files_write_sec": 0.1503,
+    "small_files_write_kb_s": 3196.056,
+    "small_files_read_sec": 0.0356,
+    "small_files_read_kb_s": 13956.2,
+    "large_file_write_sec": 0.0686,
+    "large_file_write_mb_s": 58.366,
+    "large_file_read_sec": 0.0016,
+    "large_file_read_mb_s": 2573.738,
+    "service_readonly_checks_sec": 0.0017,
+    "integrity_verified": true
+  },
+  "comparisons": {
+    "small_files_write": {
+      "v0.6.2_kb_s": 3062.566,
+      "v1.0.0_kb_s": 3196.056,
+      "speedup_ratio": 1.04
+    },
+    "large_file_write": {
+      "v0.6.2_mb_s": 55.616,
+      "v1.0.0_mb_s": 58.366,
+      "speedup_ratio": 1.05
+    },
+    "service_readonly_checks": {
+      "v0.6.2_sec": 0.1223,
+      "v1.0.0_sec": 0.0017,
+      "speedup_ratio": 71.94
+    }
+  }
+}

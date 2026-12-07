@@ -1,0 +1,18 @@
+{
+  "version": "1.3.0",
+  "disk": "/dev/disk6",
+  "filesystem": "NTFS",
+  "commit_stream": true,
+  "helper_v5": true,
+  "seq_64m_write_s": 9.599,
+  "seq_64m_write_mbps": 6.67,
+  "seq_64m_read_s": 1.282,
+  "seq_64m_read_mbps": 49.92,
+  "seq_64m_flushing_emitted": true,
+  "seq_64m_all_v3": true,
+  "folder17_zip_total_s": 9.726,
+  "folder17_zip_mbps": 4.99,
+  "atomic_recursive_delete_s": 1.414,
+  "post_test_write_available": true,
+  "post_test_log_clean": true
+}

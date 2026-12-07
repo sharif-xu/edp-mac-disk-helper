@@ -1,0 +1,26 @@
+{
+  "benchmark": "real_usb_disk7_v101_vs_v110",
+  "device": "external_usb_exchange_partition_ntfs",
+  "v1.0.1_baseline": {
+    "engine_read_32MB_mbps": 29.2,
+    "raw_helper_readbatch_mbps": 105.0
+  },
+  "v1.1.0_measured": {
+    "volume_seq_read_32MB_sec": 0.49,
+    "volume_seq_read_32MB_mbps": 65.28,
+    "export_64MB_sec": 1.42,
+    "export_64MB_mbps": 45.08,
+    "write_64MB_full_pipeline_sec": 11.543,
+    "write_64MB_full_pipeline_mbps": 5.54,
+    "coalesced_16items_sec": 5.774,
+    "write_phases": [
+      "batch",
+      "stage",
+      "verify_stage",
+      "seal",
+      "write",
+      "verify_disk"
+    ]
+  },
+  "cleanup_verified": true
+}

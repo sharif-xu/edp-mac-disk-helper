@@ -1,0 +1,76 @@
+{
+  "benchmark": "isolated_64mb_ntfs_import_and_export_v100_vs_v101",
+  "payload_bytes": 67108864,
+  "note": "Measured on isolated 128 MiB NTFS image using InstrumentedEngine (in-memory file seek + XOR cipher + SHA256 verification). Isolates host Python/SQLite/NTFS-3G/IPC/chunking overhead from physical USB flash speed.",
+  "v1.0.0": {
+    "mode": "v100",
+    "connect_write_status_sec": 0.6278,
+    "connect_read_ipc_calls": 8,
+    "import_64mb_sec": 1.1441,
+    "import_64mb_mbps": 55.94,
+    "export_64mb_sec": 0.0185,
+    "export_64mb_mbps": 3456.96,
+    "engine_stats_import": {
+      "read_calls": 266,
+      "raw_calls": 0,
+      "seal_calls": 263,
+      "write_batch_spawns": 17,
+      "helper_lines": 263
+    },
+    "engine_stats_export": {
+      "read_calls": 265,
+      "raw_calls": 0,
+      "seal_calls": 0,
+      "write_batch_spawns": 0,
+      "helper_lines": 0
+    },
+    "write_phases_seen": [
+      "batch",
+      "write"
+    ],
+    "progress_events_count": 18,
+    "export_has_total_bytes": false,
+    "before_bin_bytes": 67174400
+  },
+  "v1.0.1": {
+    "mode": "v101",
+    "connect_write_status_sec": 0.0014,
+    "connect_read_ipc_calls": 5,
+    "import_64mb_sec": 0.3288,
+    "import_64mb_mbps": 194.67,
+    "export_64mb_sec": 0.015,
+    "export_64mb_mbps": 4271.83,
+    "engine_stats_import": {
+      "read_calls": 2,
+      "raw_calls": 0,
+      "seal_calls": 1,
+      "write_batch_spawns": 1,
+      "helper_lines": 39
+    },
+    "engine_stats_export": {
+      "read_calls": 66,
+      "raw_calls": 0,
+      "seal_calls": 0,
+      "write_batch_spawns": 0,
+      "helper_lines": 0
+    },
+    "write_phases_seen": [
+      "batch",
+      "stage",
+      "verify_stage",
+      "seal",
+      "write",
+      "verify_disk"
+    ],
+    "progress_events_count": 166,
+    "export_has_total_bytes": true,
+    "before_bin_bytes": 67174400
+  },
+  "speedup": {
+    "connect_write_status_x": 448.43,
+    "import_64mb_x": 3.48,
+    "export_64mb_x": 1.23,
+    "import_read_ipc_reduction_x": 133.0,
+    "helper_line_reduction_x": 6.74
+  }
+}

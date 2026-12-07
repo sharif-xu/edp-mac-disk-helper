@@ -1,0 +1,45 @@
+# macOS & Editors
+.DS_Store
+._*
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Compiled binaries & native libraries
+work/ntfs-adapter/EDPNTFSReader
+work/ntfs-adapter/edp-engine-server
+work/ntfs-adapter/edp-disk-helper
+work/ntfs-adapter/edp-device-watcher
+*.dylib
+*.so
+*.a
+*.o
+*.lo
+*.la
+.libs/
+.deps/
+
+# Installer & build outputs
+outputs/
+work/installer-speed/payload/
+work/installer-speed/scripts/
+work/installer-speed/resources/
+work/installer-speed/disk/
+work/installer-speed/*.pkg
+work/installer-speed/*.plist
+*.pkg
+*.dmg
+*.zip
+*.app/
+
+# Local test images, third-party C trees & proprietary engine binary
+work/reverse/
+work/ntfs-tests/
+work/multifs-tests/
+work/ntfs-3g-2026.9.28/
+work/fatfs/

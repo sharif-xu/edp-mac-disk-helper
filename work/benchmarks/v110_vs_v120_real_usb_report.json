@@ -1,0 +1,30 @@
+{
+  "benchmark": "real_usb_disk7_v110_vs_v120",
+  "helper_v5": true,
+  "v1.1.0_baseline": {
+    "volume_seq_read_32MB_mbps": 65.28,
+    "export_64MB_sec": 1.42,
+    "export_64MB_mbps": 45.08,
+    "write_64MB_full_pipeline_sec": 11.543,
+    "write_64MB_full_pipeline_mbps": 5.54
+  },
+  "v1.2.0_measured": {
+    "volume_seq_read_32MB_sec": 0.482,
+    "volume_seq_read_32MB_mbps": 66.41,
+    "export_64MB_sec": 1.194,
+    "export_64MB_mbps": 53.59,
+    "write_64MB_full_pipeline_sec": 5.885,
+    "write_64MB_full_pipeline_mbps": 10.88,
+    "write_64MB_phase_times_sec": {
+      "batch": 0.0,
+      "stage": 0.261,
+      "verify_stage": 0.046,
+      "seal": 0.361,
+      "write": 4.357,
+      "verify_disk": 0.86
+    },
+    "folder_17files_48_5MB_sec": 21.686,
+    "folder_17files_48_5MB_mbps": 2.24
+  },
+  "cleanup_and_logfile_clean_verified": true
+}

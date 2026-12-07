@@ -1,0 +1,9 @@
+[project]
+name = "ntfs-adapter"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "cheroot>=11.1.2",
+    "dissect-ntfs>=3.16",
+    "wsgidav>=4.4.0",
+]
